@@ -1,0 +1,6 @@
+User-Agent: *
+Allow: /
+Disallow: /admin/
+
+Host: https://cognisecadvisory.com
+Sitemap: https://cognisecadvisory.com/sitemap.xml
